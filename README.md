@@ -14,4 +14,4 @@ Then open <http://localhost:8000>.
 
 ## Deploy
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` deploys the site to GitHub Pages when changes are pushed to `main`. Enable GitHub Pages for the repository if it is not already enabled.
+The GitHub Actions workflow in `.github/workflows/pages.yml` deploys the site to GitHub Pages when changes are pushed to `main`. Before the first deployment, enable Pages in **Settings → Pages** and select **GitHub Actions** as the build and deployment source. The workflow skips deployment until Pages is enabled.
