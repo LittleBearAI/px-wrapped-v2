@@ -25,9 +25,9 @@ const galleries = {
     },
     {
       file: "pet-02.jpg",
-      description: "Sleek greyhound wearing bright pink bunny pajamas",
+      description: "Grey cat wearing bright pink bunny pajamas",
       title: "Senior Armpit Nudger",
-      review: "Frequently interrupts camera calls by shoving a cold nose into armpits until taken for a walk."
+      review: "Frequently interrupts camera calls by stepping across the keyboard and nudging elbows for attention."
     },
     {
       file: "pet-03.jpg",
@@ -50,41 +50,41 @@ const galleries = {
     },
     {
       file: "pet-06.jpg",
-      description: "Tan pup out cold on a sofa cushion with tongue sticking out",
-      title: "Tongue-Out Lounger",
-      review: "Out cold on the sofa cushion with tongue fully extended throughout all team standups."
+      description: "Tan pup out cold on a sofa cushion cuddling a toy",
+      title: "Toy Cuddle Champion",
+      review: "Snoozes through standups while keeping a prized toy securely tucked in for comfort."
     },
     {
       file: "pet-07.jpg",
       description: "Fold-eared gray cat curled into a tight ball on a sofa cushion",
       title: "Couch Slump Champion",
-      review: "Refuses to participate in camera-on meetings; strictly observes couch ergonomics.",
+      review: "Refuses to participate in camera-on meetings; strictly tests couch ergonomics.",
       imagePosition: "center top"
     },
     {
       file: "pet-08.jpg",
-      description: "Two red golden retrievers on high alert in front of an illuminated tree",
-      title: "Holiday Tree Inspecting Duo",
-      review: "Security team maintaining active patrol against wrapping paper threats."
+      description: "Cat on high alert in front of an illuminated tree",
+      title: "Holiday Tree Inspector",
+      review: "Security guard maintaining active patrol against wrapping paper threats."
     },
     {
       file: "pet-09.jpg",
-      description: "Blue-eyed Siamese cat making intense eye contact from a wooden staircase",
-      title: "Staircase Stare Master",
-      review: "Monitors hallway transit and judges project timelines from the steps.",
+      description: "Blue-eyed Siamese cat asleep on a wooden staircase",
+      title: "Staircase Nap Master",
+      review: "Sleeps through hallway transit and misses every project deadline from the steps.",
       imagePosition: "center top"
     },
     {
       file: "pet-10.jpg",
-      description: "Fluffy orange cat peeking from underneath an elevated laptop riser",
-      title: "Executive Desk Peeker",
-      review: "Provides low-profile supervision from the under-desk wire compartment."
+      description: "Sleepy fluffy orange cat tucked underneath an elevated laptop riser",
+      title: "Executive Desk Napper",
+      review: "Provides low-profile supervision by sleeping through the entire under-desk meeting."
     },
     {
       file: "pet-11.jpg",
-      description: "Attentive German Shepherd standing watch in an open courtyard",
-      title: "The Multi-Continental Guard",
-      review: "Stationed in Bhusawal, India. Too far away to disrupt calls, but keeping spirit watch."
+      description: "Two attentive dogs standing watch together",
+      title: "The Double-Duty Guard",
+      review: "Keeping watch at home and making sure no delivery, squirrel, or snack escapes the yard."
     },
     {
       file: "pet-12.png",
@@ -95,8 +95,8 @@ const galleries = {
     {
       file: "pet-13.png",
       description: "Pure white cat curled asleep hugging a soft pink plush toy",
-      title: "Plushie Snuggler",
-      review: "Assigned to emotional support duties; clocked 0 deliverables, 100% comfort.",
+      title: "Pajama Jammer",
+      review: "Assigned to after-hours pajama cuddling; clocked 0 deliverables, 100% comfort.",
       imagePosition: "center 100%"
     },
     {
@@ -132,14 +132,14 @@ const galleries = {
     {
       file: "qotd-01.png",
       description: "Two yellow Labrador retrievers lounging side by side",
-      title: "Holiday Tree Inspecting Duo",
-      review: "Security team maintaining active patrol against wrapping paper threats."
+      title: "The Dual-Patrol Pair",
+      review: "Security guard duty is twice as effective when both patrol dogs are taking the sofa."
     },
     {
       file: "qotd-02.png",
       description: "A greyhound wearing oversized pink glasses",
-      title: "The Show-Stopper",
-      review: "Rarely interrupts, but when on screen, causes total derailment of meeting agendas."
+      title: "The Four-Eyed Show-Stopper",
+      review: "Arrives in pink glasses and immediately stops every meeting to verify the dress code."
     }
   ],
   map: [

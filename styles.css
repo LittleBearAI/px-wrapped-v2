@@ -522,17 +522,6 @@ h1, h2, h3, p { margin-top: 0; }
 .poll-stat strong { display: block; margin-bottom: 5px; color: var(--blue); font: 700 1.1rem var(--display); }
 .poll-stat p { margin: 0; color: var(--muted); font-size: .73rem; line-height: 1.5; }
 
-.honors-section { max-width: none; background: #f2f1e9; color: var(--ink); }
-.honors-section .section-index { color: #657f00; }
-.honors-section .section-heading h2 em { color: #657f00; }
-.honors-section .section-intro { color: #65675f; }
-.honors-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr)); gap: 10px; }
-.honor-card { min-height: 245px; padding: 24px 21px 20px; background: rgba(16,17,15,.035); border: 1px solid rgba(16,17,15,.18); }
-.honor-symbol { display: inline-block; margin-bottom: 26px; color: #657f00; font-size: 1.7rem; }
-.honor-card h3 { min-height: 44px; margin: 0 0 15px; font: 700 1.08rem/1.1 var(--display); letter-spacing: -.035em; }
-.honor-winner { margin-bottom: 10px; font-weight: 700; }
-.honor-card p:last-child { margin: 0; color: #65675f; font-size: .8rem; line-height: 1.55; }
-
 .closing {
   padding: clamp(90px, 13vw, 185px) 24px;
   text-align: center;
@@ -652,7 +641,6 @@ h1, h2, h3, p { margin-top: 0; }
   .quote-card:last-child { grid-column: auto; }
   .quote-card { min-height: 250px; padding: 28px; }
   .poll-bento { grid-template-columns: 1fr 1fr; }
-  .honor-card { min-height: 225px; padding: 20px 15px; }
   .site-footer { flex-direction: column; padding: 21px 24px; }
   .lightbox { width: 100vw; height: 100svh; padding: 56px 43px; border: 0; }
   .lightbox-prev { left: 4px; }
