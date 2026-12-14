@@ -241,8 +241,10 @@ h1, h2, h3, p { margin-top: 0; }
   color: var(--muted);
   font-size: 1rem;
   line-height: 1.75;
+  text-wrap: pretty;
 }
 .year-section .section-intro { margin-top: 24px; }
+.year-section .intro-tail { display: inline-block; }
 .year-quote {
   max-width: 900px;
   margin: 30px 0 8px;
