@@ -21,133 +21,122 @@ const galleries = {
       file: "pet-01.jpg",
       description: "Striped tabby cat lying across a desk mousepad inspecting monitors",
       title: "Chief Mousepad Supervisor",
-      review: "Prefers to inspect sprint burndown charts while lying directly across the mousepad.",
-      accent: "🎅"
+      review: "Prefers to inspect sprint burndown charts while lying directly across the mousepad."
     },
     {
       file: "pet-02.jpg",
       description: "Sleek greyhound wearing bright pink bunny pajamas",
       title: "Senior Armpit Nudger",
-      review: "Frequently interrupts camera calls by shoving a cold nose into armpits until taken for a walk.",
-      accent: "🎀"
+      review: "Frequently interrupts camera calls by shoving a cold nose into armpits until taken for a walk."
     },
     {
       file: "pet-03.jpg",
       description: "Fluffy gray cat armed with bright green Hulk fists",
       title: "The 100-Call Disrupter",
-      review: "Vocal participation score: 100/100. Always unmuting at the exact wrong moment.",
-      accent: "🥊"
+      review: "Vocal participation score: 100/100. Always unmuting at the exact wrong moment."
     },
     {
       file: "pet-04.jpg",
       description: "Fluffy cat perched atop a high shelf",
       title: "The High Su-purr-visor",
-      review: "Does not do actual work; prefers to look down judgmentally from high pedestals.",
-      accent: "🔔"
+      review: "Does not do actual work; prefers to look down judgmentally from high pedestals."
     },
     {
       file: "pet-05.png",
       description: "Sleek black kitten sitting directly on open laptop keys",
       title: "Hardware Takeover Specialist",
-      review: "Ensures no emails are sent without random string approval (asdf;;;jkl;).",
-      accent: "🧣"
+      review: "Ensures no emails are sent without random string approval (asdf;;;jkl;)."
     },
     {
       file: "pet-06.jpg",
       description: "Tan pup out cold on a sofa cushion with tongue sticking out",
       title: "Tongue-Out Lounger",
-      review: "Out cold on the sofa cushion with tongue fully extended throughout all team standups.",
-      accent: "🧣"
+      review: "Out cold on the sofa cushion with tongue fully extended throughout all team standups."
     },
     {
       file: "pet-07.jpg",
       description: "Fold-eared gray cat curled into a tight ball on a sofa cushion",
       title: "Couch Slump Champion",
-      review: "Refuses to participate in camera-on meetings; strictly observes couch ergonomics.",
-      accent: "🧶"
+      review: "Refuses to participate in camera-on meetings; strictly observes couch ergonomics."
     },
     {
       file: "pet-08.jpg",
       description: "Two red golden retrievers on high alert in front of an illuminated tree",
       title: "Holiday Tree Inspecting Duo",
-      review: "Security team maintaining active patrol against wrapping paper threats.",
-      accent: "🎄"
+      review: "Security team maintaining active patrol against wrapping paper threats."
     },
     {
       file: "pet-09.jpg",
       description: "Blue-eyed Siamese cat making intense eye contact from a wooden staircase",
       title: "Staircase Stare Master",
-      review: "Monitors hallway transit and judges project timelines from the steps.",
-      accent: "🎀"
+      review: "Monitors hallway transit and judges project timelines from the steps."
     },
     {
       file: "pet-10.jpg",
       description: "Fluffy orange cat peeking from underneath an elevated laptop riser",
       title: "Executive Desk Peeker",
-      review: "Provides low-profile supervision from the under-desk wire compartment.",
-      accent: "❄️"
+      review: "Provides low-profile supervision from the under-desk wire compartment."
     },
     {
       file: "pet-11.jpg",
       description: "Attentive German Shepherd standing watch in an open courtyard",
       title: "The Multi-Continental Guard",
-      review: "Stationed in Bhusawal, India. Too far away to disrupt calls, but keeping spirit watch.",
-      accent: "⭐"
+      review: "Stationed in Bhusawal, India. Too far away to disrupt calls, but keeping spirit watch."
     },
     {
       file: "pet-12.png",
       description: "Small white fluffy pup sitting quietly beside a keyboard",
       title: "The Show-Stopper",
-      review: "Rarely interrupts, but when on screen, causes total derailment of meeting agendas.",
-      accent: "🦌"
+      review: "Rarely interrupts, but when on screen, causes total derailment of meeting agendas."
     },
     {
       file: "pet-13.png",
       description: "Pure white cat curled asleep hugging a soft pink plush toy",
       title: "Plushie Snuggler",
-      review: "Assigned to emotional support duties; clocked 0 deliverables, 100% comfort.",
-      accent: "🧦"
+      review: "Assigned to emotional support duties; clocked 0 deliverables, 100% comfort."
     },
     {
       file: "pet-14.png",
       description: "Two bonded cats curled up together snoozing on an armchair",
       title: "Double-Deck Nap Partners",
-      review: "Conducting parallel asynchronous nap workflows during active sprint hours.",
-      accent: "🎁"
+      review: "Conducting parallel asynchronous nap workflows during active sprint hours."
     },
     {
       file: "pet-15.jpg",
       description: "Golden-brown dog resting its chin directly on a desk chair armrest",
       title: "Headrest Observer",
-      review: "Provides continuous, heavy chin-support during all design critique sessions.",
-      accent: "❄️"
+      review: "Provides continuous, heavy chin-support during all design critique sessions."
     },
     {
       file: "pet-16.jpg",
       description: "Long-haired tuxedo cat sitting behind a dual-monitor setup",
       title: "The Wire Inspector",
-      review: "Quality control specialist verifying that power cables remain completely untouched.",
-      accent: "🔔"
+      review: "Quality control specialist verifying that power cables remain completely untouched."
     },
     {
       file: "pet-17.jpg",
       description: "Black-and-white pup sitting upright on a kitchen rug listening quietly",
       title: "Silent Standup Lurker",
-      review: "Maintains perfect attendance on all daily standups with zero audio feedback.",
-      accent: "🧣"
+      review: "Maintains perfect attendance on all daily standups with zero audio feedback."
     },
     {
       file: "pet-18.jpg",
       description: "Calico cat stretched out basking in afternoon window sunlight",
       title: "Executive Sunbeam Chaser",
-      review: "Tracks natural light shifts across the home office with relentless dedication.",
-      accent: "🌟"
+      review: "Tracks natural light shifts across the home office with relentless dedication."
+    },
+    {
+      file: "qotd-01.png",
+      description: "Two yellow Labrador retrievers lounging side by side",
+      title: "Holiday Tree Inspecting Duo",
+      review: "Security team maintaining active patrol against wrapping paper threats."
+    },
+    {
+      file: "qotd-02.png",
+      description: "A greyhound wearing oversized pink glasses",
+      title: "The Show-Stopper",
+      review: "Rarely interrupts, but when on screen, causes total derailment of meeting agendas."
     }
-  ],
-  qotd: [
-    { file: "qotd-01.png", description: "A screenshot from a funny team chat moment" },
-    { file: "qotd-02.png", description: "A screenshot from a team conversation about an outage" },
-    { file: "qotd-03.png", description: "Another screenshot from the team's chat" }
   ],
   map: [
     { file: "travel-map.png", description: "The team's global travel map, with work and vacation routes" }
@@ -183,13 +172,9 @@ function addGallery(gridName, galleryName) {
     image.loading = "lazy";
     image.decoding = "async";
     if (galleryName === "pets") {
-      const accent = document.createElement("span");
       const details = document.createElement("span");
       const title = document.createElement("span");
       const review = document.createElement("span");
-      accent.className = "pet-accent";
-      accent.setAttribute("aria-hidden", "true");
-      accent.textContent = item.accent;
       details.className = "pet-details";
       title.className = "pet-title";
       title.textContent = item.title;
@@ -197,7 +182,7 @@ function addGallery(gridName, galleryName) {
       review.textContent = item.review;
       details.append(title, review);
       button.setAttribute("aria-label", `View image: ${item.title}. ${item.review}`);
-      button.append(image, accent, details);
+      button.append(image, details);
     } else {
       button.setAttribute("aria-label", `View image: ${description}`);
       button.append(image);
@@ -210,7 +195,6 @@ function addGallery(gridName, galleryName) {
 addGallery("impact", "impact");
 addGallery("north-high", "north-high");
 addGallery("pets", "pets");
-addGallery("qotd", "qotd");
 
 document.querySelectorAll(".map-button").forEach((button) => {
   imageButtons.set(button, { gallery: galleries.map, index: 0 });

@@ -267,7 +267,7 @@ h1, h2, h3, p { margin-top: 0; }
 .stat-number {
   margin-bottom: 22px;
   color: var(--lime);
-  font: 700 clamp(2.7rem, 4.4vw, 4.35rem)/1 var(--display);
+  font: 700 clamp(2rem, 3.5vw, 3.6rem)/1 var(--display);
   letter-spacing: -.02em;
   white-space: nowrap;
 }
@@ -289,40 +289,7 @@ h1, h2, h3, p { margin-top: 0; }
   border-bottom: 1px solid var(--line);
   text-align: center;
 }
-.note-mark { flex: 0 0 auto; color: var(--pink); font-size: 2.1rem; }
 .year-note p { max-width: 940px; margin: 0; color: #d5d6cd; font-size: 1rem; line-height: 1.7; }
-.infinity-banner {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin-top: 24px;
-  padding: 11px 15px;
-  overflow: hidden;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 40px;
-}
-.infinity-tag {
-  flex: 0 0 auto;
-  padding: 4px 9px;
-  color: var(--ink);
-  background: var(--pink);
-  border-radius: 20px;
-  font: 700 .65rem var(--display);
-  letter-spacing: .08em;
-}
-.marquee-viewport { min-width: 0; overflow: hidden; white-space: nowrap; }
-.marquee-track {
-  display: flex;
-  width: max-content;
-  color: var(--muted);
-  font-size: .8rem;
-  font-weight: 700;
-  letter-spacing: .035em;
-  animation: infinity-marquee 35s linear infinite;
-}
-.marquee-track span { flex: 0 0 auto; padding-right: 30px; }
-@keyframes infinity-marquee { to { transform: translateX(-50%); } }
 
 .travel-section { background: #d3fb43; color: var(--ink); max-width: none; }
 .travel-section .section-index { color: #4a5b08; }
@@ -383,7 +350,7 @@ h1, h2, h3, p { margin-top: 0; }
 }
 .travel-fact strong span { font-size: 1em; }
 .travel-fact p:last-child { max-width: 360px; margin: 9px 0 0; color: #454a3a; font-size: .85rem; line-height: 1.6; }
-.travel-fact-accent strong { color: #506d00; }
+.travel-fact-accent strong { color: var(--ink); }
 
 .together-section { max-width: none; }
 .gathering-group + .gathering-group { margin-top: 68px; }
@@ -475,21 +442,6 @@ h1, h2, h3, p { margin-top: 0; }
   min-height: 0;
   object-fit: cover;
 }
-.pet-accent {
-  position: absolute;
-  z-index: 1;
-  top: 9px;
-  right: 9px;
-  display: grid;
-  width: 42px;
-  height: 42px;
-  place-items: center;
-  background: rgba(16, 17, 15, .78);
-  border: 1px solid rgba(244, 244, 236, .35);
-  border-radius: 50%;
-  font-size: 1.55rem;
-  transform: rotate(9deg);
-}
 .pet-details { display: block; min-height: 142px; padding: 14px; }
 .pet-title {
   display: block;
@@ -532,15 +484,6 @@ h1, h2, h3, p { margin-top: 0; }
   letter-spacing: -.045em;
 }
 .quote-card p { position: relative; margin: 0; font-size: .78rem; font-weight: 700; }
-.chat-gallery {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 13px;
-  margin-top: 24px;
-}
-.chat-gallery .photo-tile { aspect-ratio: 1.2; background: #f3f3f3; }
-.chat-gallery .photo-tile img { object-fit: contain; }
-
 .poll-bento {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -667,7 +610,7 @@ h1, h2, h3, p { margin-top: 0; }
   .section-heading h2 { font-size: clamp(3.2rem, 13vw, 5.3rem); }
   .stats-grid { gap: 9px; }
   .stat-card { min-height: 220px; padding: 20px 17px; }
-  .stat-number { font-size: clamp(2.45rem, 9vw, 3.8rem); }
+  .stat-number { font-size: clamp(1.5rem, 7.5vw, 2.3rem); }
   .travel-facts { grid-template-columns: 1fr; }
   .travel-fact, .travel-fact + .travel-fact { padding: 21px 0; border-left: 0; }
   .travel-fact + .travel-fact { border-top: 1px solid rgba(16,17,15,.3); }
@@ -680,8 +623,6 @@ h1, h2, h3, p { margin-top: 0; }
   .quote-grid { grid-template-columns: 1fr; gap: 10px; }
   .quote-card:last-child { grid-column: auto; }
   .quote-card { min-height: 250px; padding: 28px; }
-  .chat-gallery { grid-template-columns: 1fr 1fr; gap: 8px; }
-  .chat-gallery .photo-tile:last-child { grid-column: span 2; aspect-ratio: 1.8; }
   .poll-bento { grid-template-columns: 1fr 1fr; }
   .honor-card { min-height: 225px; padding: 20px 15px; }
   .site-footer { flex-direction: column; padding: 21px 24px; }
