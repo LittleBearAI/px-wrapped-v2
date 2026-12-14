@@ -67,7 +67,7 @@ button { font: inherit; }
   align-items: center;
   gap: 10px;
   text-decoration: none;
-  font: 700 .78rem var(--display);
+  font: 700 1.8rem/1 var(--display);
   letter-spacing: .12em;
   white-space: nowrap;
 }
@@ -96,7 +96,7 @@ button { font: inherit; }
   padding: 26px 0 23px;
   color: var(--muted);
   text-decoration: none;
-  font-size: .72rem;
+  font-size: 1.8rem;
   font-weight: 700;
   white-space: nowrap;
   transition: color .2s ease;
@@ -140,8 +140,8 @@ button { font: inherit; }
 h1, h2, h3, p { margin-top: 0; }
 .hero h1 {
   margin: 0;
-  font: 700 clamp(4.5rem, 11vw, 10.2rem)/.87 var(--display);
-  letter-spacing: -.095em;
+  font: 700 clamp(4.5rem, 9vw, 8rem)/.87 var(--display);
+  letter-spacing: .005em;
 }
 .hero h1 span {
   color: transparent;
@@ -153,6 +153,13 @@ h1, h2, h3, p { margin-top: 0; }
   color: #d1d2c9;
   font-size: clamp(.98rem, 1.35vw, 1.13rem);
   line-height: 1.75;
+}
+.hero-attribution {
+  margin: -15px 0 25px;
+  color: var(--muted);
+  font-size: .84rem;
+  font-weight: 700;
+  text-align: right;
 }
 .text-link {
   display: inline-flex;
@@ -245,7 +252,7 @@ h1, h2, h3, p { margin-top: 0; }
 .section-heading h2, .closing h2 {
   margin: 0;
   font: 700 clamp(3.2rem, 7.8vw, 7rem)/.92 var(--display);
-  letter-spacing: -.085em;
+  letter-spacing: .01em;
 }
 .section-heading h2 em, .closing h2 em {
   color: var(--lime);
@@ -275,7 +282,7 @@ h1, h2, h3, p { margin-top: 0; }
   margin-bottom: 22px;
   color: var(--lime);
   font: 700 clamp(2.7rem, 4.4vw, 4.35rem)/1 var(--display);
-  letter-spacing: -.08em;
+  letter-spacing: -.02em;
   white-space: nowrap;
 }
 .stat-number span { font-size: .62em; }
@@ -287,15 +294,17 @@ h1, h2, h3, p { margin-top: 0; }
 .year-note {
   display: flex;
   align-items: center;
-  gap: 25px;
-  max-width: 920px;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1120px;
   margin: 44px auto 0;
   padding: 27px 0;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
+  text-align: center;
 }
-.note-mark { color: var(--pink); font-size: 2.1rem; }
-.year-note p { margin: 0; color: #d5d6cd; font-size: 1rem; line-height: 1.7; }
+.note-mark { flex: 0 0 auto; color: var(--pink); font-size: 2.1rem; }
+.year-note p { max-width: 940px; margin: 0; color: #d5d6cd; font-size: 1rem; line-height: 1.7; }
 .infinity-banner {
   display: flex;
   align-items: center;
@@ -321,8 +330,9 @@ h1, h2, h3, p { margin-top: 0; }
   display: flex;
   width: max-content;
   color: var(--muted);
-  font-size: .77rem;
+  font-size: .8rem;
   font-weight: 700;
+  letter-spacing: .035em;
   animation: infinity-marquee 35s linear infinite;
 }
 .marquee-track span { flex: 0 0 auto; padding-right: 30px; }
@@ -385,7 +395,7 @@ h1, h2, h3, p { margin-top: 0; }
   font: 700 clamp(1.5rem, 2.8vw, 2.25rem) var(--display);
   letter-spacing: -.055em;
 }
-.travel-fact strong span { font-size: .58em; letter-spacing: 0; }
+.travel-fact strong span { font-size: 1em; }
 .travel-fact p:last-child { max-width: 360px; margin: 9px 0 0; color: #454a3a; font-size: .85rem; line-height: 1.6; }
 .travel-fact-accent strong { color: #506d00; }
 
@@ -402,7 +412,30 @@ h1, h2, h3, p { margin-top: 0; }
 .gallery-heading h3 { margin: 0 0 14px; font: 700 1.45rem var(--display); }
 .gallery-heading p { margin: 0 0 14px; color: var(--muted); font-size: .83rem; }
 .photo-grid { display: grid; gap: 12px; }
-.photo-grid-gatherings { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.gallery-carousel { position: relative; }
+.carousel-controls { display: flex; justify-content: flex-end; gap: 8px; margin: 0 0 12px; }
+.carousel-controls button {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  color: var(--paper);
+  cursor: pointer;
+  background: var(--panel-light);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font-size: 1.2rem;
+}
+.carousel-controls button:hover, .carousel-controls button:focus-visible { color: var(--ink); background: var(--lime); }
+.photo-grid-gatherings {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: var(--muted) transparent;
+  scrollbar-width: thin;
+}
 .photo-tile {
   position: relative;
   display: block;
@@ -423,8 +456,15 @@ h1, h2, h3, p { margin-top: 0; }
 }
 .photo-tile:hover img, .photo-tile:focus-visible img { transform: scale(1.055); filter: saturate(1.08); }
 .photo-tile:focus-visible, .map-button:focus-visible { outline: 3px solid var(--lime); outline-offset: 4px; }
-.photo-grid-gatherings .photo-tile { aspect-ratio: 1.38; }
-.photo-grid-gatherings .photo-tile:nth-child(4n + 1) { aspect-ratio: 1.05; }
+.photo-grid-gatherings .photo-tile {
+  flex: 0 0 calc((100% - 24px) / 3);
+  aspect-ratio: 4 / 3;
+  scroll-snap-align: start;
+}
+.photo-grid-gatherings .photo-tile img {
+  min-height: 0;
+  object-fit: contain;
+}
 
 .pets-section { max-width: none; background: #191b18; }
 .pets-section .section-index { color: var(--pink); }
@@ -434,9 +474,45 @@ h1, h2, h3, p { margin-top: 0; }
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 10px;
 }
-.pet-gallery .photo-tile { aspect-ratio: .92; }
-.pet-gallery .photo-tile:nth-child(5n + 2), .pet-gallery .photo-tile:nth-child(5n + 4) { aspect-ratio: .78; }
-.pet-gallery .photo-tile img { min-height: 150px; }
+.pet-gallery .photo-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  overflow: hidden;
+  text-align: left;
+  cursor: zoom-in;
+}
+.pet-gallery .photo-tile img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.12;
+  min-height: 0;
+  object-fit: cover;
+}
+.pet-accent {
+  position: absolute;
+  z-index: 1;
+  top: 9px;
+  right: 9px;
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  background: rgba(16, 17, 15, .78);
+  border: 1px solid rgba(244, 244, 236, .35);
+  border-radius: 50%;
+  font-size: 1.55rem;
+  transform: rotate(9deg);
+}
+.pet-details { display: block; min-height: 142px; padding: 14px; }
+.pet-title {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--pink);
+  font: 700 .98rem/1.2 var(--display);
+}
+.pet-review { display: block; color: var(--muted); font-size: .78rem; line-height: 1.5; }
+.pet-card:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
 .pet-signoff {
   margin: 35px 0 0;
   color: var(--pink);
@@ -580,15 +656,18 @@ h1, h2, h3, p { margin-top: 0; }
   .pet-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .quote-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .quote-card:last-child { grid-column: span 2; }
+  .brand { font-size: 1.2rem; }
+  .main-nav { gap: clamp(10px, 1.4vw, 16px); }
+  .main-nav a { font-size: .95rem; }
 }
 @media (max-width: 700px) {
   .site-header { display: block; padding: 12px 18px 0; }
-  .brand { height: 36px; }
-  .main-nav { gap: 22px; margin: 0 -18px; padding: 0 18px; }
-  .main-nav a { padding: 14px 0 16px; font-size: .69rem; }
+  .brand { height: 36px; font-size: 1.55rem; }
+  .main-nav { gap: 16px; margin: 0 -18px; padding: 0 18px; }
+  .main-nav a { padding: 14px 0 16px; font-size: .78rem; }
   .main-nav a::after { bottom: 8px; }
   .hero { display: block; min-height: unset; padding: 68px 24px 92px; }
-  .hero h1 { font-size: clamp(4.2rem, 18vw, 7rem); }
+  .hero h1 { font-size: clamp(3rem, 15vw, 5.2rem); }
   .hero-quote { max-width: 520px; }
   .hero-art { width: min(100%, 440px); height: 390px; margin: 28px auto 0; }
   .hero-photo-one { width: 61%; height: 58%; }
@@ -607,12 +686,11 @@ h1, h2, h3, p { margin-top: 0; }
   .travel-fact, .travel-fact + .travel-fact { padding: 21px 0; border-left: 0; }
   .travel-fact + .travel-fact { border-top: 1px solid rgba(16,17,15,.3); }
   .gallery-heading { display: block; }
-  .photo-grid-gatherings { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  .photo-grid-gatherings .photo-tile { aspect-ratio: 1; }
-  .photo-grid-gatherings .photo-tile:nth-child(4n + 1) { aspect-ratio: .9; }
-  .pet-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
-  .pet-gallery .photo-tile { aspect-ratio: .85; }
-  .pet-gallery .photo-tile img { min-height: 100px; }
+  .photo-grid-gatherings { gap: 8px; }
+  .photo-grid-gatherings .photo-tile { flex-basis: 78%; aspect-ratio: 4 / 3; }
+  .pet-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .pet-details { min-height: 0; padding: 12px; }
+  .pet-review { font-size: .8rem; }
   .quote-grid { grid-template-columns: 1fr; gap: 10px; }
   .quote-card:last-child { grid-column: auto; }
   .quote-card { min-height: 250px; padding: 28px; }
