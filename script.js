@@ -45,7 +45,8 @@ const galleries = {
       file: "pet-05.png",
       description: "Sleek black kitten sitting directly on open laptop keys",
       title: "Hardware Takeover Specialist",
-      review: "Ensures no emails are sent without random string approval (asdf;;;jkl;)."
+      review: "Ensures no emails are sent without random string approval (asdf;;;jkl;).",
+      imagePosition: "center 100%"
     },
     {
       file: "pet-06.jpg",
@@ -57,7 +58,8 @@ const galleries = {
       file: "pet-07.jpg",
       description: "Fold-eared gray cat curled into a tight ball on a sofa cushion",
       title: "Couch Slump Champion",
-      review: "Refuses to participate in camera-on meetings; strictly observes couch ergonomics."
+      review: "Refuses to participate in camera-on meetings; strictly observes couch ergonomics.",
+      imagePosition: "center top"
     },
     {
       file: "pet-08.jpg",
@@ -69,7 +71,8 @@ const galleries = {
       file: "pet-09.jpg",
       description: "Blue-eyed Siamese cat making intense eye contact from a wooden staircase",
       title: "Staircase Stare Master",
-      review: "Monitors hallway transit and judges project timelines from the steps."
+      review: "Monitors hallway transit and judges project timelines from the steps.",
+      imagePosition: "center top"
     },
     {
       file: "pet-10.jpg",
@@ -93,7 +96,8 @@ const galleries = {
       file: "pet-13.png",
       description: "Pure white cat curled asleep hugging a soft pink plush toy",
       title: "Plushie Snuggler",
-      review: "Assigned to emotional support duties; clocked 0 deliverables, 100% comfort."
+      review: "Assigned to emotional support duties; clocked 0 deliverables, 100% comfort.",
+      imagePosition: "center 100%"
     },
     {
       file: "pet-14.png",
@@ -172,6 +176,9 @@ function addGallery(gridName, galleryName) {
     image.loading = "lazy";
     image.decoding = "async";
     if (galleryName === "pets") {
+      if (item.imagePosition) {
+        button.style.setProperty("--pet-image-position", item.imagePosition);
+      }
       const details = document.createElement("span");
       const title = document.createElement("span");
       const review = document.createElement("span");
