@@ -72,17 +72,6 @@ button { font: inherit; }
   white-space: nowrap;
 }
 .brand b { color: var(--lime); }
-.brand-mark {
-  display: grid;
-  width: 31px;
-  height: 31px;
-  place-items: center;
-  color: var(--ink);
-  background: var(--lime);
-  border-radius: 50%;
-  font-size: .73rem;
-  letter-spacing: -.06em;
-}
 .main-nav {
   display: flex;
   align-items: center;
@@ -147,20 +136,6 @@ h1, h2, h3, p { margin-top: 0; }
   color: transparent;
   -webkit-text-stroke: 1.5px var(--lime);
 }
-.hero-quote {
-  max-width: 620px;
-  margin: 34px 0 28px;
-  color: #d1d2c9;
-  font-size: clamp(.98rem, 1.35vw, 1.13rem);
-  line-height: 1.75;
-}
-.hero-attribution {
-  margin: -15px 0 25px;
-  color: var(--muted);
-  font-size: .84rem;
-  font-weight: 700;
-  text-align: right;
-}
 .text-link {
   display: inline-flex;
   align-items: center;
@@ -203,19 +178,14 @@ h1, h2, h3, p { margin-top: 0; }
   position: absolute;
   top: 0;
   right: 1%;
-  display: grid;
-  width: 112px;
-  height: 112px;
-  place-content: center;
-  color: var(--ink);
-  background: var(--lime);
-  border-radius: 50%;
-  text-align: center;
-  font: 700 1rem/.92 var(--display);
-  letter-spacing: -.04em;
+  width: 150px;
+  height: 110px;
   transform: rotate(12deg);
 }
-.hero-sticker span { font-size: .65rem; letter-spacing: .13em; }
+.hero-sticker svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.hat-brim, .hat-crown { fill: var(--pink); stroke: #ffc1df; stroke-width: 2; stroke-linejoin: round; }
+.hat-band { fill: #d93f87; }
+.hat-sparkle { fill: #fff3fa; }
 .hero-bottom {
   position: absolute;
   right: clamp(24px, 9vw, 140px);
@@ -264,6 +234,22 @@ h1, h2, h3, p { margin-top: 0; }
   color: var(--muted);
   font-size: 1rem;
   line-height: 1.75;
+}
+.year-section .section-intro { margin-top: 24px; }
+.year-quote {
+  max-width: 900px;
+  margin: 30px 0 8px;
+  color: #d1d2c9;
+  font-size: clamp(.98rem, 1.35vw, 1.13rem);
+  line-height: 1.75;
+}
+.year-quote-attribution {
+  max-width: 900px;
+  margin: 0;
+  color: var(--muted);
+  font-size: .84rem;
+  font-weight: 700;
+  text-align: right;
 }
 .stats-grid {
   display: grid;
@@ -673,7 +659,7 @@ h1, h2, h3, p { margin-top: 0; }
   .hero-photo-one { width: 61%; height: 58%; }
   .hero-photo-two { width: 48%; height: 49%; }
   .hero-photo-three { width: 40%; height: 34%; }
-  .hero-sticker { width: 87px; height: 87px; font-size: .79rem; }
+  .hero-sticker { width: 112px; height: 82px; }
   .hero-bottom { right: 24px; left: 24px; font-size: .58rem; }
   .section { padding: 80px 23px; }
   .section-heading-row { display: block; }
