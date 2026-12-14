@@ -176,17 +176,12 @@ h1, h2, h3, p { margin-top: 0; }
 .hero-photo-three { bottom: 5%; left: 3%; width: 39%; height: 35%; transform: rotate(-3deg); }
 .hero-sticker {
   position: absolute;
-  top: 0;
-  right: 1%;
-  width: 150px;
-  height: 110px;
-  transform: rotate(12deg);
+  top: -6px;
+  right: -2%;
+  width: 190px;
+  height: 170px;
 }
-.hero-sticker svg { display: block; width: 100%; height: 100%; overflow: visible; }
-.hat-brim, .hat-crown { fill: var(--pink); stroke: #ffc1df; stroke-width: 2; stroke-linejoin: round; }
-.hat-band { fill: #d93f87; }
-.hat-crease { fill: none; stroke: #ffe0ef; stroke-linecap: round; stroke-width: 3; }
-.hat-sparkle { fill: #fff3fa; }
+.hero-sticker img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .hero-bottom {
   position: absolute;
   right: clamp(24px, 9vw, 140px);
@@ -620,7 +615,7 @@ h1, h2, h3, p { margin-top: 0; }
   .hero-photo-one { width: 61%; height: 58%; }
   .hero-photo-two { width: 48%; height: 49%; }
   .hero-photo-three { width: 40%; height: 34%; }
-  .hero-sticker { width: 112px; height: 82px; }
+  .hero-sticker { top: -2px; right: -1%; width: 126px; height: 112px; }
   .hero-bottom { right: 24px; left: 24px; font-size: .58rem; }
   .hero-bottom .text-link { font-size: .72rem; }
   .section { padding: 80px 23px; }
